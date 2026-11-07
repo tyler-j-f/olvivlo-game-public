@@ -1,8 +1,8 @@
 # Olvivlo
 
-Olvivlo is a flying arcade game in development for iPhone and iPad.
+Cause a little trouble in a small town as a mini flying hippo. Take flight to complete challenges and compete online.
 
-A tiny purple hippo with wings, loose in a 90s house, school, office and more. One minute on the clock. Grab every star, fly solo or online, and hit back.
+Olvivlo is a flying arcade game in development for iPhone and iPad.
 
 Fly through a house, school, office, fire station and police station, each generated fresh for another run. Collect stars, dodge the people trying to swat you, blow bubbles back and make use of magnets, multipliers, bubble buddies, warps and more.
 
@@ -24,4 +24,3 @@ Built in Unity. The art is procedural, made in code; music uses CC0 loops from O
 This repository hosts the public pages, not the game source. The existing `hippo-house/` URLs remain available for links already in use.
 
 Contact: [support@olvivlo.com](mailto:support@olvivlo.com)
-
